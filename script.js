@@ -1,0 +1,1 @@
+const firstCur = document.getElementById("firstCurency");

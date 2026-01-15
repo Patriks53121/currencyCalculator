@@ -13,23 +13,18 @@ SEK: { EUR: 0.087, GBP: 0.075, USD: 0.095, CHF: 0.093, SEK: 1.00 }
 
 ammount.addEventListener("keyup", function() {
     fromAmmount = ammount.value;
-    toAmmount = (baseRates[firstSelector.value][secondSelector] * ammount.value);
+    toAmmount = (baseRates[firstSelector.value][secondSelector.value] * ammount.value);
+
     result.innerText = "Result: " + fromAmmount + firstSelector.value + " = " + toAmmount + secondSelector.value;
-    // switch(firstSelector){
-    //     case "EUR":
-    //         (baseRates.EUR * ammount) * baseRates[secondSelector];
-    //         break;
-    //     case "GBP":
-    //         (baseRates.GBP * ammount) * baseRates[secondSelector];
-    //         break;
-    //     case "USD":
-    //         (baseRates.USD * ammount) * baseRates[secondSelector];
-    //         break;
-    //     case "CHF":
-    //         (baseRates.CHF * ammount) * baseRates[secondSelector];
-    //         break;
-    //     case "SEK":
-    //         (baseRates.SEK * ammount) * baseRates[secondSelector];
-    //         break;
-    // }
+    
+});
+
+firstSelector.addEventListener("change", function() {
+    ammount.value = "";
+    result.innerText = "Result: "
+});
+
+secondSelector.addEventListener("change", function() {
+    ammount.value = "";
+    result.innerText = "Result: "
 });

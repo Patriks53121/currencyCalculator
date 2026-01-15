@@ -15,7 +15,7 @@ ammount.addEventListener("keyup", function() {
     fromAmmount = ammount.value;
     toAmmount = (baseRates[firstSelector.value][secondSelector.value] * ammount.value);
 
-    result.innerText = "Result: " + fromAmmount + firstSelector.value + " = " + toAmmount + secondSelector.value;
+    result.innerText = "Result: " + fromAmmount + " " + firstSelector.value + " = " + toAmmount + " " + secondSelector.value;
     
 });
 

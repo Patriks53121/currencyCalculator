@@ -7,7 +7,7 @@
   </head>
   <body>
     <h1>Calculator</h1>
-    <label for="firstCurencyAmount">Enter curency and ammount from</label>
+    <label for="ammount">Enter curency and ammount from</label>
     <br />
     <select id="firstCurencySelector">
       <option value="EUR">EUR</option>
@@ -16,9 +16,9 @@
       <option value="CHF">CHF</option>
       <option value="SEK">SEK</option>
     </select>
-    <input type="number" id="firstCurencyAmount" />
+    <input type="number" id="ammount" />
     <br />
-    <label for="firstCurencyAmount">Enter curency and ammount To</label>
+    <label>Enter curency To</label>
     <br />
     <select id="secondCurencySelector">
       <option value="EUR">EUR</option>
@@ -27,7 +27,7 @@
       <option value="CHF">CHF</option>
       <option value="SEK">SEK</option>
     </select>
-    <p>Ammount:</p>
+    <p id="result">Result:</p>
   </body>
   <script src="script.js"></script>
 </html>
